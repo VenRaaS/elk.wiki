@@ -27,3 +27,7 @@ input {
 	}
 }
 </pre>
+
+#### Reference
+* https://www.elastic.co/guide/en/logstash/current/deploying-and-scaling.html#deploying-logstash-forwarder
+* https://github.com/elastic/logstash-forwarder
