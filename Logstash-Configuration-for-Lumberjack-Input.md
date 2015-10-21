@@ -3,7 +3,7 @@
 In this command, the key and create will be created at '/etc/ssl/' folder.
 <pre>
 [user@hostname]$ su
-[root@hostname]$ openssl req -x509 -newkey rsa:2048 -keyout /etc/ssl/logstash-forwarder.key -out /etc/ssl/logstash-forwarder.crt -nodes -days 3650
+[root@hostname]$ openssl req -x509 -newkey rsa:2048 -keyout /etc/ssl/venraas-logstash-forwarder.key -out /etc/ssl/venraas-logstash-forwarder.crt -nodes -days 3650
 </pre>
 
 #### Update plugin 'logstash-input-lumberjack'
