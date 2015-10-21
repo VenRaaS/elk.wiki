@@ -21,5 +21,29 @@ export PATH=$PATH:/usr/local/go/bin
 [user@hostname]$ ./logstash-forwarder -help
 
 #### Start to forward weblog to logstash instance
-[user@hostname]$ ./logstash-forwarder -config weblog-forward.conf
+1. Change the file location (${File Location}) in your case,
+<pre>
+{
+  "network": {
+    "servers": [ "xxx.xxx.xxx:xxxx" ],
 
+    "ssl certificate": "/etc/ssl/logstash-forwarder.crt",
+    "ssl key": "/etc/ssl/logstash-forwarder.key",
+
+    "ssl ca": "/etc/ssl/logstash-forwarder.crt",
+
+    "timeout": 15
+  },
+
+  "files": [
+     {
+      "paths": [
+        "${File Location}"
+      ],
+      "fields": { "type": "test" }
+    }
+  ]
+}
+</pre>
+2. Start to forward data to logstash instance
+[user@hostname]$ ./logstash-forwarder -config weblog-forward.conf
