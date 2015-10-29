@@ -46,4 +46,6 @@ export PATH=$PATH:/usr/local/go/bin
 }
 </pre>
 2. Start to forward data to logstash instance
+<pre>
 [user@hostname]$ ./logstash-forwarder -config weblog-forward.conf
+</pre>
