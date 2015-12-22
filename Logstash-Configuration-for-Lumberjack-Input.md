@@ -28,6 +28,8 @@ input {
 }
 </pre>
 
+GOTO see real config: https://github.com/VenRaaS/elk/tree/master/logstash/conf
+
 #### Reference
 * https://www.elastic.co/guide/en/logstash/current/deploying-and-scaling.html#deploying-logstash-forwarder
 * https://github.com/elastic/logstash-forwarder
