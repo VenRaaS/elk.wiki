@@ -49,3 +49,5 @@ export PATH=$PATH:/usr/local/go/bin
 <pre>
 [user@hostname]$ ./logstash-forwarder -config weblog-forward.conf
 </pre>
+
+GOTO see real config: https://github.com/VenRaaS/elk/tree/master/logstash-forward/conf 
