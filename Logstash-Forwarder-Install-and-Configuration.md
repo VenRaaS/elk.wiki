@@ -14,6 +14,11 @@ Add /usr/local/go/bin to the PATH environment variable.
 add this line :
 export PATH=$PATH:/usr/local/go/bin
 
+<pre>
+[user@hostname]$ source ~/.bash_profile
+</pre>
+
+
 #### install 'logstash forwarder'
 [user@hostname]$ git clone git://github.com/elasticsearch/logstash-forwarder.git
 [user@hostname]$ cd logstash-forwarder
