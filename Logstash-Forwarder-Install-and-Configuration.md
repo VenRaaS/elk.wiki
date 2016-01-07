@@ -21,8 +21,11 @@ export PATH=$PATH:/usr/local/go/bin
 
 #### install 'logstash forwarder'
 [user@hostname]$ git clone git://github.com/elasticsearch/logstash-forwarder.git
-[user@hostname]$ cd logstash-forwarder
+
+[user@hostname]$ cd logstash-forwarder 
+
 [user@hostname]$ go build -o logstash-forwarder
+
 [user@hostname]$ ./logstash-forwarder -help
 
 #### Start to forward weblog to logstash instance
