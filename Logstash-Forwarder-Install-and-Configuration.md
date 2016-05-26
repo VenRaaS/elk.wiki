@@ -59,3 +59,6 @@ export PATH=$PATH:/usr/local/go/bin
 </pre>
 
 GOTO see real config: https://github.com/VenRaaS/elk/tree/master/logstash-forward/conf 
+
+### Reference
+* [logstash-forwarder](https://github.com/elastic/logstash-forwarder)
