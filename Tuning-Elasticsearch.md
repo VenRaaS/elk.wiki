@@ -1,3 +1,6 @@
+## Mapping
+* [Mapping changes](https://www.elastic.co/guide/en/elasticsearch/reference/current/breaking_50_mapping_changes.html)
+
 ## Reference
 * [Sizing Elasticsearch](https://www.elastic.co/blog/found-sizing-elasticsearch)
 * [Six Ways to Crash Elasticsearch](https://www.elastic.co/blog/found-crash-elasticsearch#mapping-explosion)
