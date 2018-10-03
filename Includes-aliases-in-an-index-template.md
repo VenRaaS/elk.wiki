@@ -21,3 +21,5 @@ PUT _template/template_1
     }
 }
 ```
+
+where ```{index}-alias```, the ```{index}``` will be replaced with the actual index name.
